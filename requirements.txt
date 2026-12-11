@@ -1,4 +1,4 @@
 # Dependencias declaradas del proyecto.
 # Versiones antiguas a propósito: Dependabot debe detectarlas.
-requests==2.19.1
+requests==2.33.0
 urllib3==2.8.0
